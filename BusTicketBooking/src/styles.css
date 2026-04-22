@@ -1,0 +1,39 @@
+/* Page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Headings */
+h1, h3, h4 {
+  text-align: center;
+}
+
+/* Buttons */
+button {
+  padding: 5px 10px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* Inputs */
+input {
+  padding: 5px;
+  margin: 5px 0;
+  width: 200px;
+}
+
+/* Bus list */
+div {
+  margin-bottom: 10px;
+}
+
+/* Table-like spacing */
+p {
+  margin: 5px 0;
+}
+
+/* Booking form */
+form, .form {
+  margin-top: 10px;
+}

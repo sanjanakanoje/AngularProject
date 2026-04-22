@@ -1,0 +1,65 @@
+<!-- 
+
+
+<button *ngIf="!showForm && !booked" (click)="openForm()">
+  Book
+</button>
+
+<div *ngIf="showForm && !booked">
+
+  <h4>Booking for {{bus.name}}</h4>
+
+  <input placeholder="Your Name" [(ngModel)]="name">
+  <br><br>
+
+  <input type="number" [(ngModel)]="seats" min="1">
+  <br><br>
+
+  <button (click)="bookTicket()">Confirm Booking</button>
+
+</div>
+
+<div *ngIf="booked">
+  ✅ Ticket booked for {{name}} ({{seats}} seats) on {{bus.name}}
+</div> -->
+
+
+
+
+<!-- BOOK BUTTON -->
+<button *ngIf="!showForm && !booked" (click)="openForm()">
+  Book
+</button>
+
+<!-- FORM -->
+<div *ngIf="showForm && !booked">
+
+  <h4>Booking for {{bus.name}}</h4>
+
+  <input placeholder="Name" [(ngModel)]="name">
+  <br><br>
+
+  <input type="email" placeholder="Email" [(ngModel)]="email">
+  <br><br>
+
+  <input placeholder="Address" [(ngModel)]="address">
+  <br><br>
+
+  <input type="number" [(ngModel)]="seats" min="1" (input)="calculatePrice()">
+  <br><br>
+
+  <p>Total Price: ₹{{totalPrice}}</p>
+
+  <button (click)="bookTicket()">Confirm Booking</button>
+
+</div>
+
+<!-- SUCCESS MESSAGE -->
+<div *ngIf="booked">
+  *Ticket booked for {{name}} <br>
+  {{email}} <br>
+  {{address}} <br>
+  Seats: {{seats}} <br>
+  Total Paid: ₹{{totalPrice}} <br>
+  Bus: {{bus.name}}
+</div>

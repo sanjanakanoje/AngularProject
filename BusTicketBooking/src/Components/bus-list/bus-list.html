@@ -1,0 +1,23 @@
+<!-- 
+
+<h3>Available Buses</h3>
+
+<div *ngFor="let bus of buses">
+  <p>
+    {{bus.name}} | {{bus.from}} → {{bus.to}} | ₹{{bus.price}}
+    <app-booking [bus]="bus"></app-booking>
+  </p>
+</div> -->
+
+
+<h3>Available Buses</h3>
+
+<div *ngFor="let bus of buses">
+  <p>
+    {{bus.name}} | {{bus.from}} → {{bus.to}} | ₹{{bus.price}}
+  </p>
+
+  <app-booking [bus]="bus"></app-booking>
+
+  <hr>
+</div>
